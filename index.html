@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Abo-Ticket</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{width:100%;background:#fff;font-family:-apple-system,sans-serif;overflow-x:hidden}
+    .top{position:fixed;top:0;left:0;width:100%;z-index:99;height:calc(68px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 16px 12px;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);-webkit-mask-image:linear-gradient(to bottom,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,#000 78%,transparent 100%)}
+    .back{position:absolute;left:16px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.85);border:1px solid #e5e7eb;display:flex;align-items:center;justify-content:center;color:#111827}
+    .title{font-size:18px;font-weight:700;color:#262b34}
+    .box{position:relative;width:100%;margin-top:calc(56px + env(safe-area-inset-top));padding-bottom:80px}
+    .img{width:100%;height:auto;display:block;image-rendering:-webkit-optimize-contrast}
+    .hide{position:absolute;top:3.7%;left:36%;width:18%;height:2.1%;background:#fff;z-index:1}
+    .logo{position:absolute;top:0;left:0;width:100%;height:auto;z-index:2;-webkit-clip-path:inset(3.75% 46% 94.2% 36.5%);clip-path:inset(3.75% 46% 94.2% 36.5%);animation:run 3.2s linear infinite alternate}
+    @keyframes run{0%{transform:translateX(-30%)}100%{transform:translateX(39%)}}
+    .nav-w{position:fixed;bottom:14px;left:0;width:100%;z-index:99;padding:0 12px;background:transparent;pointer-events:none}
+    .nav{pointer-events:auto;display:flex;background:rgba(255,255,255,.32);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:1px solid rgba(0,0,0,.11);border-radius:999px;padding:4px;box-shadow:0 4px 16px rgba(0,0,0,.08),inset 0 2px 3px rgba(255,255,255,.95),inset 0 -2px 3px rgba(255,255,255,.85)}
+    .it{flex:1;display:flex;flex-direction:column;align-items:center;padding:6px 0;border-radius:999px;color:#18181b;gap:2px;font-size:11px;font-weight:500}
+    .it.on{background:rgba(120,120,128,.16);font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg></div>
+    <div class="title">Abo-Ticket</div>
+  </div>
+  <div class="box">
+    <img class="img" src="1K9B418K4_9H8P3U.jpeg">
+    <div class="hide"></div>
+    <img class="logo" src="1K9B418K4_9H8P3U.jpeg">
+  </div>
+  <div class="nav-w"><div class="nav">
+    <div class="it"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="5" r="2.2"/><path d="M8.2 5H13a3 3 0 0 1 0 6h-2a3 3 0 0 0 0 6h7"/><polyline points="15 14 18 17 15 20"/></svg><span>Buchen</span></div>
+    <div class="it"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.7 2 6 4.7 6 8c0 4.5 6 10 6 10s6-5.5 6-10c0-3.3-2.7-6-6-6z"/><circle cx="12" cy="8" r="1.8" fill="currentColor"/></svg><span>Umgebung</span></div>
+    <div class="it on"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6a2 2 0 0 0-2 2v2.2a1.8 1.8 0 0 1 0 3.6V16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2.2a1.8 1.8 0 0 1 0-3.6V8a2 2 0 0 0-2-2H4z"/></svg><span>Reisen</span></div>
+    <div class="it"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="12" cy="10.5" r="2" fill="currentColor" stroke="none"/><path d="M8.5 16c.6-1.8 2-2.7 3.5-2.7s2.9.9 3.5 2.7" fill="currentColor" stroke="none"/></svg><span>Profil</span></div>
+  </div></div>
+</body>
+</html>
