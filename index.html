@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Deutschland-Ticket</title>
+  <script>
+    const TEN_ANH = "Grey and White Minimalist Personal Designer Link in Bio Website Mobile.jpeg";
+  </script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 100%;
+      background-color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      overflow-x: hidden;
+    }
+    .khung-ve {
+      position: relative;
+      width: 100%;
+      padding-bottom: 95px;
+    }
+    .anh-goc {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .che-logo-cu {
+      position: absolute;
+      top: 7.8%;
+      left: 38%;
+      width: 24%;
+      height: 5.8%;
+      background-color: #ffffff;
+      z-index: 1;
+    }
+    .logo-lac {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+      z-index: 2;
+      clip-path: inset(7.8% 38% 86.4% 38%);
+      transform-origin: 50.5% 10.7%;
+      animation: lacQuaLai 1.8s ease-in-out infinite alternate;
+    }
+    @keyframes lacQuaLai {
+      0% { transform: translateX(-16px) rotate(-10deg); }
+      100% { transform: translateX(16px) rotate(10deg); }
+    }
+    .bottom-nav-wrap {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 8px 14px calc(10px + env(safe-area-inset-bottom));
+      background: linear-gradient(to top, rgba(255,255,255,1) 70%, rgba(255,255,255,0));
+      z-index: 999;
+    }
+    .bottom-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid #e5e7eb;
+      border-radius: 999px;
+      padding: 4px;
+      box-shadow: 0 4px 16px rgba(
